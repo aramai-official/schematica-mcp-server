@@ -1,6 +1,6 @@
 # Schematica MCP Server
 
-A [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for browsing, creating, and managing schema projects on the [Schematica](https://schematica.io) schema library.
+A [Model Context Protocol](https://modelcontextprotocol.io) (MCP) server for browsing, creating, and managing schema projects on the [Schematica](https://library.schematica.io/) schema library.
 
 ## Quick Start
 
@@ -72,3 +72,4 @@ Some tools work without authentication. Write tools require a `token` parameter 
 
 - [Schematica](https://schematica.io)
 - [Aramai](https://www.aramai.net/)
+
