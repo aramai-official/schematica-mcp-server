@@ -1,0 +1,17 @@
+{
+  "name": "io.github.aramai-official/schematica-mcp-server",
+  "version": "1.0.0",
+  "title": "Schematica MCP Server",
+  "description": "AI-powered schema design and data modeling with Schematica",
+  "websiteUrl": "https://schematica.io",
+  "remotes": [
+    {
+      "transportType": "streamable-http",
+      "url": "https://go.coremodels.io/mcp"
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/aramai-official/schematica-mcp-server",
+    "source": "github"
+  }
+}
